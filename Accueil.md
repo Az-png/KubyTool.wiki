@@ -11,3 +11,6 @@ Appuyer sur français
 [Français ](https://github.com/Az-png/KubyTool/wiki/Fran%C3%A7ais)
 
 Click on English
+
+[English](https://github.com/Az-png/KubyTool/wiki/English)
+
