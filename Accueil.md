@@ -6,4 +6,3 @@ Welcome to the wiki explaining how to use KubyTool on your computer safely
 
 <h2> Choisissez votre langue </h2>
 
-soon
