@@ -2,4 +2,4 @@
 
 <h2> Choisissez votre langue </h2>
 
-<h3> soon </h3>
+soon
